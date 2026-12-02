@@ -1,0 +1,133 @@
+.base {
+    font-family: sans-serif;
+}
+.initial-header { /* Includes elements such as heading and back button */
+    display: flex;
+    flex-direction: row;
+    color: dodgerblue;
+    padding: 20px;
+    align-items: center;
+}
+
+.initial-headings { /* Used to accommodate subheadings (allowing them to be below headings) */
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+}
+
+.initial-header-text { /* H1 element itself */
+    position: relative;
+    left: 30px; /* to create space between H1 element and 'back' button */
+
+}
+
+/* Initial page section */
+.initial-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: dodgerblue;
+}
+
+.initial-button {
+    width: 300px;
+    padding: 5px;
+    margin: 10px;
+    color: black;
+    background-color: skyblue;
+    border: 1px solid black;
+}
+
+.initial-main-button {
+    width: 300px;
+    padding: 10px;
+    margin: 10px;
+    color: black;
+    background-color: lightblue;
+    border: 1px solid black;
+}
+/* End of initial page section */
+
+/* Licence section */
+.single-licence-container{
+    margin-bottom: 50px;  /* If adding multiple licence files, this controls spacing between licence details */
+}
+.licence-div{
+    display: flex;
+    flex-direction: column;
+    padding: 50px;
+    margin-right: 100px;
+    margin-left: 100px;
+}
+
+.licence-text {  /* Scrollable licence text area */
+    overflow-y: scroll;
+    height: 200px;
+    background-color: silver;
+}
+/* End of licence section */
+
+.back-button { /* Button to navigate back to the Front Page */
+    width: 70px;
+    height: 35px;
+    padding: 2px;
+    margin: 2px;
+    color: black;
+    background-color: white;
+    border: 1px solid dodgerblue;
+    position: relative;
+    top: 5px;
+    left: 5px;
+}
+
+/* Main menu section */
+
+
+.main-menu-header {
+    display: flex;
+    flex-direction: row;
+    color: dodgerblue;
+    margin: 3px;
+}
+
+.main-menu-header-text {
+    position: relative;
+    left: 30px;
+    font-size: 20px;
+}
+
+.main-menu-body {
+    display: grid;
+    grid-template-columns: 250px 800px;
+}
+
+.main-menu-sidebar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    width: 200px;
+    height: 700px;
+    bottom: 5px;
+    background-color: ghostwhite;
+}
+
+.main-menu-button { /* Sidebar buttons */
+    width: 200px;
+    padding: 5px;
+    color: black;
+    background-color: ghostwhite;
+    border: None;
+    font-size: 14px;
+}
+
+.main-display {
+    padding-left: 10px
+
+}
+
+.main-menu-intro {
+    color: black;
+    font-size: 18px;
+}
+/* End of main menu section  */

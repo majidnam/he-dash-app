@@ -1,0 +1,1749 @@
+{
+  "data": [
+    {
+      "legendgroup": "Engineering and technology group",
+      "marker": {
+        "color": "#636EFA",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Engineering and technology",
+      "showlegend": true,
+      "x": [
+        "Less than \u00a315,000",
+        "\u00a351,000+",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a315,000 - \u00a317,999"
+      ],
+      "y": {
+        "dtype": "i2",
+        "bdata": "WgDhAHgAZAB4AOYABAFOAksFuAZVBSYCzAG+AA=="
+      },
+      "type": "bar",
+      "xaxis": "x",
+      "yaxis": "y"
+    },
+    {
+      "legendgroup": "Engineering and technology group",
+      "marker": {
+        "color": "#636EFA",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Engineering and technology",
+      "showlegend": false,
+      "x": [
+        "\u00a321,000 - \u00a323,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a339,000 - \u00a341,999",
+        "Less than \u00a315,000",
+        "\u00a315,000 - \u00a317,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a351,000+"
+      ],
+      "y": {
+        "dtype": "i2",
+        "bdata": "tAC0AFAAmwAyAF8AWQFkAL4AzQBZAV8A6wCRAA=="
+      },
+      "type": "bar",
+      "xaxis": "x2",
+      "yaxis": "y2"
+    },
+    {
+      "legendgroup": "Engineering and technology group",
+      "marker": {
+        "color": "#636EFA",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Engineering and technology",
+      "showlegend": false,
+      "x": [
+        "\u00a330,000 - \u00a332,999",
+        "\u00a351,000+",
+        "Less than \u00a315,000",
+        "\u00a315,000 - \u00a317,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a336,000 - \u00a338,999"
+      ],
+      "y": {
+        "dtype": "i2",
+        "bdata": "uQC0AA8AFABpAMgA1wA3AF8ALQAyAFAANwA8AA=="
+      },
+      "type": "bar",
+      "xaxis": "x3",
+      "yaxis": "y3"
+    },
+    {
+      "legendgroup": "Engineering and technology group",
+      "marker": {
+        "color": "#636EFA",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Engineering and technology",
+      "showlegend": false,
+      "x": [
+        "\u00a339,000 - \u00a341,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a315,000 - \u00a317,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a321,000 - \u00a323,999",
+        "Less than \u00a315,000",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a351,000+"
+      ],
+      "y": {
+        "dtype": "i1",
+        "bdata": "LUYZFBQFDwAABWlaI0Y="
+      },
+      "type": "bar",
+      "xaxis": "x4",
+      "yaxis": "y4"
+    },
+    {
+      "legendgroup": "Computing group",
+      "marker": {
+        "color": "#00CC96",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Computing",
+      "showlegend": true,
+      "x": [
+        "\u00a345,000 - \u00a347,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a351,000+",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a315,000 - \u00a317,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a339,000 - \u00a341,999",
+        "Less than \u00a315,000"
+      ],
+      "y": {
+        "dtype": "i2",
+        "bdata": "RgBLAJYAQQDcAHECxgLKA6gCbAJUAcgAlgBfAA=="
+      },
+      "type": "bar",
+      "xaxis": "x",
+      "yaxis": "y"
+    },
+    {
+      "legendgroup": "Computing group",
+      "marker": {
+        "color": "#00CC96",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Computing",
+      "showlegend": false,
+      "x": [
+        "\u00a333,000 - \u00a335,999",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a336,000 - \u00a338,999",
+        "Less than \u00a315,000",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a315,000 - \u00a317,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a351,000+",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a348,000 - \u00a350,999"
+      ],
+      "y": {
+        "dtype": "i1",
+        "bdata": "FCMUNwpLRkEeeAoFBQU="
+      },
+      "type": "bar",
+      "xaxis": "x2",
+      "yaxis": "y2"
+    },
+    {
+      "legendgroup": "Computing group",
+      "marker": {
+        "color": "#00CC96",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Computing",
+      "showlegend": false,
+      "x": [
+        "\u00a315,000 - \u00a317,999",
+        "\u00a318,000 - \u00a320,999",
+        "Less than \u00a315,000",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a351,000+"
+      ],
+      "y": {
+        "dtype": "i2",
+        "bdata": "HgBBAAUANwAeAC0ALQBaACgAkQBpAJEARgCRAA=="
+      },
+      "type": "bar",
+      "xaxis": "x3",
+      "yaxis": "y3"
+    },
+    {
+      "legendgroup": "Computing group",
+      "marker": {
+        "color": "#00CC96",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Computing",
+      "showlegend": false,
+      "x": [
+        "\u00a318,000 - \u00a320,999",
+        "Less than \u00a315,000",
+        "\u00a315,000 - \u00a317,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a351,000+",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a324,000 - \u00a326,999"
+      ],
+      "y": {
+        "dtype": "i1",
+        "bdata": "AAAACgoFDxQPBRkeAAU="
+      },
+      "type": "bar",
+      "xaxis": "x4",
+      "yaxis": "y4"
+    },
+    {
+      "legendgroup": "Architecture, building and planning group",
+      "marker": {
+        "color": "#AB63FA",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Architecture, building and planning",
+      "showlegend": true,
+      "x": [
+        "Less than \u00a315,000",
+        "\u00a315,000 - \u00a317,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a351,000+"
+      ],
+      "y": {
+        "dtype": "i2",
+        "bdata": "HgBQAE8BTwGQARMBGQAyAFAAKAAZAGkA4QBGAA=="
+      },
+      "type": "bar",
+      "xaxis": "x",
+      "yaxis": "y"
+    },
+    {
+      "legendgroup": "Architecture, building and planning group",
+      "marker": {
+        "color": "#AB63FA",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Architecture, building and planning",
+      "showlegend": false,
+      "x": [
+        "\u00a351,000+",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a321,000 - \u00a323,999",
+        "Less than \u00a315,000",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a315,000 - \u00a317,999",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a336,000 - \u00a338,999"
+      ],
+      "y": {
+        "dtype": "i2",
+        "bdata": "GQAZABQAGQB4AFoACgCMAEYAFAAtAFUAhwAoAA=="
+      },
+      "type": "bar",
+      "xaxis": "x2",
+      "yaxis": "y2"
+    },
+    {
+      "legendgroup": "Architecture, building and planning group",
+      "marker": {
+        "color": "#AB63FA",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Architecture, building and planning",
+      "showlegend": false,
+      "x": [
+        "\u00a321,000 - \u00a323,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a315,000 - \u00a317,999",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a333,000 - \u00a335,999",
+        "Less than \u00a315,000",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a351,000+"
+      ],
+      "y": {
+        "dtype": "i2",
+        "bdata": "kQAyAPUABAH\u002fAA8AWgBuAB4AqgAFAC0ANwBaAA=="
+      },
+      "type": "bar",
+      "xaxis": "x3",
+      "yaxis": "y3"
+    },
+    {
+      "legendgroup": "Architecture, building and planning group",
+      "marker": {
+        "color": "#AB63FA",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Architecture, building and planning",
+      "showlegend": false,
+      "x": [
+        "\u00a330,000 - \u00a332,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a351,000+",
+        "\u00a315,000 - \u00a317,999",
+        "Less than \u00a315,000"
+      ],
+      "y": {
+        "dtype": "i1",
+        "bdata": "BQUFCgUAAAUAAAAFAAA="
+      },
+      "type": "bar",
+      "xaxis": "x4",
+      "yaxis": "y4"
+    },
+    {
+      "legendgroup": "Physical sciences group",
+      "marker": {
+        "color": "#EF553B",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Physical sciences",
+      "showlegend": true,
+      "x": [
+        "Less than \u00a315,000",
+        "\u00a351,000+",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a315,000 - \u00a317,999",
+        "\u00a345,000 - \u00a347,999"
+      ],
+      "y": {
+        "dtype": "i2",
+        "bdata": "UAAeAJABhwD0AVAASQIoAA8A4AEIAhkA3AAZAA=="
+      },
+      "type": "bar",
+      "xaxis": "x",
+      "yaxis": "y"
+    },
+    {
+      "legendgroup": "Physical sciences group",
+      "marker": {
+        "color": "#EF553B",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Physical sciences",
+      "showlegend": false,
+      "x": [
+        "\u00a324,000 - \u00a326,999",
+        "Less than \u00a315,000",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a315,000 - \u00a317,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a351,000+",
+        "\u00a333,000 - \u00a335,999"
+      ],
+      "y": {
+        "dtype": "i1",
+        "bdata": "FAoFGS0KCgUFBQAABQU="
+      },
+      "type": "bar",
+      "xaxis": "x2",
+      "yaxis": "y2"
+    },
+    {
+      "legendgroup": "Physical sciences group",
+      "marker": {
+        "color": "#EF553B",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Physical sciences",
+      "showlegend": false,
+      "x": [
+        "\u00a348,000 - \u00a350,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a315,000 - \u00a317,999",
+        "Less than \u00a315,000",
+        "\u00a351,000+"
+      ],
+      "y": {
+        "dtype": "i1",
+        "bdata": "BQUFAAUPGSgtNzIUCgo="
+      },
+      "type": "bar",
+      "xaxis": "x3",
+      "yaxis": "y3"
+    },
+    {
+      "legendgroup": "Physical sciences group",
+      "marker": {
+        "color": "#EF553B",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Physical sciences",
+      "showlegend": false,
+      "x": [
+        "\u00a345,000 - \u00a347,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a351,000+",
+        "Less than \u00a315,000",
+        "\u00a315,000 - \u00a317,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a321,000 - \u00a323,999"
+      ],
+      "y": {
+        "dtype": "i2",
+        "bdata": "CgAPAC0ACgBBAKAAKAAAAAoACgCHACMAMgAZAA=="
+      },
+      "type": "bar",
+      "xaxis": "x4",
+      "yaxis": "y4"
+    },
+    {
+      "legendgroup": "Mathematical sciences group",
+      "marker": {
+        "color": "#FFA15A",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Mathematical sciences",
+      "showlegend": true,
+      "x": [
+        "\u00a348,000 - \u00a350,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a315,000 - \u00a317,999",
+        "Less than \u00a315,000",
+        "\u00a351,000+"
+      ],
+      "y": {
+        "dtype": "i2",
+        "bdata": "GQAZABQANwBfAKoApAFyAdYBhgEYAWQAIwA8AA=="
+      },
+      "type": "bar",
+      "xaxis": "x",
+      "yaxis": "y"
+    },
+    {
+      "legendgroup": "Mathematical sciences group",
+      "marker": {
+        "color": "#FFA15A",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Mathematical sciences",
+      "showlegend": false,
+      "x": [
+        "\u00a351,000+",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a315,000 - \u00a317,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a342,000 - \u00a344,999",
+        "Less than \u00a315,000",
+        "\u00a339,000 - \u00a341,999"
+      ],
+      "y": {
+        "dtype": "i1",
+        "bdata": "BQUABQUFCgoKAAUABQU="
+      },
+      "type": "bar",
+      "xaxis": "x2",
+      "yaxis": "y2"
+    },
+    {
+      "legendgroup": "Mathematical sciences group",
+      "marker": {
+        "color": "#FFA15A",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Mathematical sciences",
+      "showlegend": false,
+      "x": [
+        "\u00a330,000 - \u00a332,999",
+        "\u00a351,000+",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a315,000 - \u00a317,999",
+        "Less than \u00a315,000"
+      ],
+      "y": {
+        "dtype": "i1",
+        "bdata": "Ix4FCgUKDxQjHhQPBQA="
+      },
+      "type": "bar",
+      "xaxis": "x3",
+      "yaxis": "y3"
+    },
+    {
+      "legendgroup": "Mathematical sciences group",
+      "marker": {
+        "color": "#FFA15A",
+        "line": {
+          "color": "black",
+          "width": 1
+        }
+      },
+      "name": "Mathematical sciences",
+      "showlegend": false,
+      "x": [
+        "Less than \u00a315,000",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a351,000+",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a315,000 - \u00a317,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a330,000 - \u00a332,999"
+      ],
+      "y": {
+        "dtype": "i1",
+        "bdata": "ABQABQAKDx4AAAAKChQ="
+      },
+      "type": "bar",
+      "xaxis": "x4",
+      "yaxis": "y4"
+    }
+  ],
+  "layout": {
+    "template": {
+      "data": {
+        "histogram2dcontour": [
+          {
+            "type": "histogram2dcontour",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [
+                0.0,
+                "#0d0887"
+              ],
+              [
+                0.1111111111111111,
+                "#46039f"
+              ],
+              [
+                0.2222222222222222,
+                "#7201a8"
+              ],
+              [
+                0.3333333333333333,
+                "#9c179e"
+              ],
+              [
+                0.4444444444444444,
+                "#bd3786"
+              ],
+              [
+                0.5555555555555556,
+                "#d8576b"
+              ],
+              [
+                0.6666666666666666,
+                "#ed7953"
+              ],
+              [
+                0.7777777777777778,
+                "#fb9f3a"
+              ],
+              [
+                0.8888888888888888,
+                "#fdca26"
+              ],
+              [
+                1.0,
+                "#f0f921"
+              ]
+            ]
+          }
+        ],
+        "choropleth": [
+          {
+            "type": "choropleth",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "histogram2d": [
+          {
+            "type": "histogram2d",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [
+                0.0,
+                "#0d0887"
+              ],
+              [
+                0.1111111111111111,
+                "#46039f"
+              ],
+              [
+                0.2222222222222222,
+                "#7201a8"
+              ],
+              [
+                0.3333333333333333,
+                "#9c179e"
+              ],
+              [
+                0.4444444444444444,
+                "#bd3786"
+              ],
+              [
+                0.5555555555555556,
+                "#d8576b"
+              ],
+              [
+                0.6666666666666666,
+                "#ed7953"
+              ],
+              [
+                0.7777777777777778,
+                "#fb9f3a"
+              ],
+              [
+                0.8888888888888888,
+                "#fdca26"
+              ],
+              [
+                1.0,
+                "#f0f921"
+              ]
+            ]
+          }
+        ],
+        "heatmap": [
+          {
+            "type": "heatmap",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [
+                0.0,
+                "#0d0887"
+              ],
+              [
+                0.1111111111111111,
+                "#46039f"
+              ],
+              [
+                0.2222222222222222,
+                "#7201a8"
+              ],
+              [
+                0.3333333333333333,
+                "#9c179e"
+              ],
+              [
+                0.4444444444444444,
+                "#bd3786"
+              ],
+              [
+                0.5555555555555556,
+                "#d8576b"
+              ],
+              [
+                0.6666666666666666,
+                "#ed7953"
+              ],
+              [
+                0.7777777777777778,
+                "#fb9f3a"
+              ],
+              [
+                0.8888888888888888,
+                "#fdca26"
+              ],
+              [
+                1.0,
+                "#f0f921"
+              ]
+            ]
+          }
+        ],
+        "contourcarpet": [
+          {
+            "type": "contourcarpet",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "contour": [
+          {
+            "type": "contour",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [
+                0.0,
+                "#0d0887"
+              ],
+              [
+                0.1111111111111111,
+                "#46039f"
+              ],
+              [
+                0.2222222222222222,
+                "#7201a8"
+              ],
+              [
+                0.3333333333333333,
+                "#9c179e"
+              ],
+              [
+                0.4444444444444444,
+                "#bd3786"
+              ],
+              [
+                0.5555555555555556,
+                "#d8576b"
+              ],
+              [
+                0.6666666666666666,
+                "#ed7953"
+              ],
+              [
+                0.7777777777777778,
+                "#fb9f3a"
+              ],
+              [
+                0.8888888888888888,
+                "#fdca26"
+              ],
+              [
+                1.0,
+                "#f0f921"
+              ]
+            ]
+          }
+        ],
+        "surface": [
+          {
+            "type": "surface",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [
+                0.0,
+                "#0d0887"
+              ],
+              [
+                0.1111111111111111,
+                "#46039f"
+              ],
+              [
+                0.2222222222222222,
+                "#7201a8"
+              ],
+              [
+                0.3333333333333333,
+                "#9c179e"
+              ],
+              [
+                0.4444444444444444,
+                "#bd3786"
+              ],
+              [
+                0.5555555555555556,
+                "#d8576b"
+              ],
+              [
+                0.6666666666666666,
+                "#ed7953"
+              ],
+              [
+                0.7777777777777778,
+                "#fb9f3a"
+              ],
+              [
+                0.8888888888888888,
+                "#fdca26"
+              ],
+              [
+                1.0,
+                "#f0f921"
+              ]
+            ]
+          }
+        ],
+        "mesh3d": [
+          {
+            "type": "mesh3d",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "scatter": [
+          {
+            "fillpattern": {
+              "fillmode": "overlay",
+              "size": 10,
+              "solidity": 0.2
+            },
+            "type": "scatter"
+          }
+        ],
+        "parcoords": [
+          {
+            "type": "parcoords",
+            "line": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterpolargl": [
+          {
+            "type": "scatterpolargl",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "bar": [
+          {
+            "error_x": {
+              "color": "#2a3f5f"
+            },
+            "error_y": {
+              "color": "#2a3f5f"
+            },
+            "marker": {
+              "line": {
+                "color": "#E5ECF6",
+                "width": 0.5
+              },
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "bar"
+          }
+        ],
+        "scattergeo": [
+          {
+            "type": "scattergeo",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterpolar": [
+          {
+            "type": "scatterpolar",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "histogram": [
+          {
+            "marker": {
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "histogram"
+          }
+        ],
+        "scattergl": [
+          {
+            "type": "scattergl",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatter3d": [
+          {
+            "type": "scatter3d",
+            "line": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            },
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scattermap": [
+          {
+            "type": "scattermap",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterternary": [
+          {
+            "type": "scatterternary",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scattercarpet": [
+          {
+            "type": "scattercarpet",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "carpet": [
+          {
+            "aaxis": {
+              "endlinecolor": "#2a3f5f",
+              "gridcolor": "white",
+              "linecolor": "white",
+              "minorgridcolor": "white",
+              "startlinecolor": "#2a3f5f"
+            },
+            "baxis": {
+              "endlinecolor": "#2a3f5f",
+              "gridcolor": "white",
+              "linecolor": "white",
+              "minorgridcolor": "white",
+              "startlinecolor": "#2a3f5f"
+            },
+            "type": "carpet"
+          }
+        ],
+        "table": [
+          {
+            "cells": {
+              "fill": {
+                "color": "#EBF0F8"
+              },
+              "line": {
+                "color": "white"
+              }
+            },
+            "header": {
+              "fill": {
+                "color": "#C8D4E3"
+              },
+              "line": {
+                "color": "white"
+              }
+            },
+            "type": "table"
+          }
+        ],
+        "barpolar": [
+          {
+            "marker": {
+              "line": {
+                "color": "#E5ECF6",
+                "width": 0.5
+              },
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "barpolar"
+          }
+        ],
+        "pie": [
+          {
+            "automargin": true,
+            "type": "pie"
+          }
+        ]
+      },
+      "layout": {
+        "autotypenumbers": "strict",
+        "colorway": [
+          "#636efa",
+          "#EF553B",
+          "#00cc96",
+          "#ab63fa",
+          "#FFA15A",
+          "#19d3f3",
+          "#FF6692",
+          "#B6E880",
+          "#FF97FF",
+          "#FECB52"
+        ],
+        "font": {
+          "color": "#2a3f5f"
+        },
+        "hovermode": "closest",
+        "hoverlabel": {
+          "align": "left"
+        },
+        "paper_bgcolor": "white",
+        "plot_bgcolor": "#E5ECF6",
+        "polar": {
+          "bgcolor": "#E5ECF6",
+          "angularaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "radialaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          }
+        },
+        "ternary": {
+          "bgcolor": "#E5ECF6",
+          "aaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "baxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "caxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          }
+        },
+        "coloraxis": {
+          "colorbar": {
+            "outlinewidth": 0,
+            "ticks": ""
+          }
+        },
+        "colorscale": {
+          "sequential": [
+            [
+              0.0,
+              "#0d0887"
+            ],
+            [
+              0.1111111111111111,
+              "#46039f"
+            ],
+            [
+              0.2222222222222222,
+              "#7201a8"
+            ],
+            [
+              0.3333333333333333,
+              "#9c179e"
+            ],
+            [
+              0.4444444444444444,
+              "#bd3786"
+            ],
+            [
+              0.5555555555555556,
+              "#d8576b"
+            ],
+            [
+              0.6666666666666666,
+              "#ed7953"
+            ],
+            [
+              0.7777777777777778,
+              "#fb9f3a"
+            ],
+            [
+              0.8888888888888888,
+              "#fdca26"
+            ],
+            [
+              1.0,
+              "#f0f921"
+            ]
+          ],
+          "sequentialminus": [
+            [
+              0.0,
+              "#0d0887"
+            ],
+            [
+              0.1111111111111111,
+              "#46039f"
+            ],
+            [
+              0.2222222222222222,
+              "#7201a8"
+            ],
+            [
+              0.3333333333333333,
+              "#9c179e"
+            ],
+            [
+              0.4444444444444444,
+              "#bd3786"
+            ],
+            [
+              0.5555555555555556,
+              "#d8576b"
+            ],
+            [
+              0.6666666666666666,
+              "#ed7953"
+            ],
+            [
+              0.7777777777777778,
+              "#fb9f3a"
+            ],
+            [
+              0.8888888888888888,
+              "#fdca26"
+            ],
+            [
+              1.0,
+              "#f0f921"
+            ]
+          ],
+          "diverging": [
+            [
+              0,
+              "#8e0152"
+            ],
+            [
+              0.1,
+              "#c51b7d"
+            ],
+            [
+              0.2,
+              "#de77ae"
+            ],
+            [
+              0.3,
+              "#f1b6da"
+            ],
+            [
+              0.4,
+              "#fde0ef"
+            ],
+            [
+              0.5,
+              "#f7f7f7"
+            ],
+            [
+              0.6,
+              "#e6f5d0"
+            ],
+            [
+              0.7,
+              "#b8e186"
+            ],
+            [
+              0.8,
+              "#7fbc41"
+            ],
+            [
+              0.9,
+              "#4d9221"
+            ],
+            [
+              1,
+              "#276419"
+            ]
+          ]
+        },
+        "xaxis": {
+          "gridcolor": "white",
+          "linecolor": "white",
+          "ticks": "",
+          "title": {
+            "standoff": 15
+          },
+          "zerolinecolor": "white",
+          "automargin": true,
+          "zerolinewidth": 2
+        },
+        "yaxis": {
+          "gridcolor": "white",
+          "linecolor": "white",
+          "ticks": "",
+          "title": {
+            "standoff": 15
+          },
+          "zerolinecolor": "white",
+          "automargin": true,
+          "zerolinewidth": 2
+        },
+        "scene": {
+          "xaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          },
+          "yaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          },
+          "zaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          }
+        },
+        "shapedefaults": {
+          "line": {
+            "color": "#2a3f5f"
+          }
+        },
+        "annotationdefaults": {
+          "arrowcolor": "#2a3f5f",
+          "arrowhead": 0,
+          "arrowwidth": 1
+        },
+        "geo": {
+          "bgcolor": "white",
+          "landcolor": "#E5ECF6",
+          "subunitcolor": "white",
+          "showland": true,
+          "showlakes": true,
+          "lakecolor": "white"
+        },
+        "title": {
+          "x": 0.05
+        }
+      }
+    },
+    "xaxis": {
+      "anchor": "y",
+      "domain": [
+        0.0,
+        1.0
+      ],
+      "matches": "x4",
+      "showticklabels": false,
+      "title": {
+        "text": "salary_band"
+      },
+      "showline": true,
+      "linewidth": 1,
+      "linecolor": "black",
+      "zerolinecolor": "black",
+      "mirror": true,
+      "gridcolor": "black",
+      "categoryorder": "array",
+      "categoryarray": [
+        "Less than \u00a315,000",
+        "\u00a315,000 - \u00a317,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a351,000+"
+      ]
+    },
+    "yaxis": {
+      "anchor": "x",
+      "domain": [
+        0.84375,
+        1.0
+      ],
+      "title": {
+        "text": "number"
+      },
+      "showline": true,
+      "linewidth": 1,
+      "linecolor": "black",
+      "zerolinecolor": "black",
+      "mirror": true,
+      "gridcolor": "black"
+    },
+    "xaxis2": {
+      "anchor": "y2",
+      "domain": [
+        0.0,
+        1.0
+      ],
+      "matches": "x4",
+      "showticklabels": false,
+      "title": {
+        "text": "salary_band"
+      },
+      "showline": true,
+      "linewidth": 1,
+      "linecolor": "black",
+      "zerolinecolor": "black",
+      "mirror": true,
+      "gridcolor": "black",
+      "categoryorder": "array",
+      "categoryarray": [
+        "Less than \u00a315,000",
+        "\u00a315,000 - \u00a317,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a351,000+"
+      ]
+    },
+    "yaxis2": {
+      "anchor": "x2",
+      "domain": [
+        0.5625,
+        0.71875
+      ],
+      "title": {
+        "text": "number"
+      },
+      "showline": true,
+      "linewidth": 1,
+      "linecolor": "black",
+      "zerolinecolor": "black",
+      "mirror": true,
+      "gridcolor": "black"
+    },
+    "xaxis3": {
+      "anchor": "y3",
+      "domain": [
+        0.0,
+        1.0
+      ],
+      "matches": "x4",
+      "showticklabels": false,
+      "title": {
+        "text": "salary_band"
+      },
+      "showline": true,
+      "linewidth": 1,
+      "linecolor": "black",
+      "zerolinecolor": "black",
+      "mirror": true,
+      "gridcolor": "black",
+      "categoryorder": "array",
+      "categoryarray": [
+        "Less than \u00a315,000",
+        "\u00a315,000 - \u00a317,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a351,000+"
+      ]
+    },
+    "yaxis3": {
+      "anchor": "x3",
+      "domain": [
+        0.28125,
+        0.4375
+      ],
+      "title": {
+        "text": "number"
+      },
+      "showline": true,
+      "linewidth": 1,
+      "linecolor": "black",
+      "zerolinecolor": "black",
+      "mirror": true,
+      "gridcolor": "black"
+    },
+    "xaxis4": {
+      "anchor": "y4",
+      "domain": [
+        0.0,
+        1.0
+      ],
+      "title": {
+        "text": "salary_band"
+      },
+      "showline": true,
+      "linewidth": 1,
+      "linecolor": "black",
+      "zerolinecolor": "black",
+      "mirror": true,
+      "gridcolor": "black",
+      "categoryorder": "array",
+      "categoryarray": [
+        "Less than \u00a315,000",
+        "\u00a315,000 - \u00a317,999",
+        "\u00a318,000 - \u00a320,999",
+        "\u00a321,000 - \u00a323,999",
+        "\u00a324,000 - \u00a326,999",
+        "\u00a327,000 - \u00a329,999",
+        "\u00a330,000 - \u00a332,999",
+        "\u00a333,000 - \u00a335,999",
+        "\u00a336,000 - \u00a338,999",
+        "\u00a339,000 - \u00a341,999",
+        "\u00a342,000 - \u00a344,999",
+        "\u00a345,000 - \u00a347,999",
+        "\u00a348,000 - \u00a350,999",
+        "\u00a351,000+"
+      ]
+    },
+    "yaxis4": {
+      "anchor": "x4",
+      "domain": [
+        0.0,
+        0.15625
+      ],
+      "title": {
+        "text": "number"
+      },
+      "showline": true,
+      "linewidth": 1,
+      "linecolor": "black",
+      "zerolinecolor": "black",
+      "mirror": true,
+      "gridcolor": "black"
+    },
+    "annotations": [
+      {
+        "font": {
+          "size": 16
+        },
+        "showarrow": false,
+        "text": "First degree",
+        "x": 0.5,
+        "xanchor": "center",
+        "xref": "paper",
+        "y": 1.0,
+        "yanchor": "bottom",
+        "yref": "paper"
+      },
+      {
+        "font": {
+          "size": 16
+        },
+        "showarrow": false,
+        "text": "Other undergraduate",
+        "x": 0.5,
+        "xanchor": "center",
+        "xref": "paper",
+        "y": 0.71875,
+        "yanchor": "bottom",
+        "yref": "paper"
+      },
+      {
+        "font": {
+          "size": 16
+        },
+        "showarrow": false,
+        "text": "Postgraduate (taught)",
+        "x": 0.5,
+        "xanchor": "center",
+        "xref": "paper",
+        "y": 0.4375,
+        "yanchor": "bottom",
+        "yref": "paper"
+      },
+      {
+        "font": {
+          "size": 16
+        },
+        "showarrow": false,
+        "text": "Postgraduate (research)",
+        "x": 0.5,
+        "xanchor": "center",
+        "xref": "paper",
+        "y": 0.15625,
+        "yanchor": "bottom",
+        "yref": "paper"
+      }
+    ],
+    "legend": {
+      "title": {
+        "text": "subject_area_of_degree"
+      },
+      "borderwidth": 1
+    },
+    "plot_bgcolor": "white",
+    "bargroupgap": 0.2,
+    "barmode": "stack",
+    "width": 900,
+    "height": 800,
+    "title": {
+      "font": {
+        "size": 14
+      },
+      "text": "All 'number' values have been rounded to the nearest multiple of 5.\nThe 'number' value for each bar in the stack has been rounded individually to the nearest multiple of 5.",
+      "yref": "container",
+      "y": 0.05,
+      "xref": "container",
+      "xanchor": "left",
+      "x": 0.05
+    },
+    "margin": {
+      "b": 170
+    }
+  }
+}
